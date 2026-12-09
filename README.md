@@ -33,10 +33,10 @@ Hein Thu Tun
 ## Website Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.webp)
+![Home Page](screenshots/home.png)
 
 ### About Us
-![About Us](screenshots/about-us.webp)
+![About Us](screenshots/about-us.png)
 
 ### Programs
-![Programs](screenshots/programs.webp)
+![Programs](screenshots/programs.png)
