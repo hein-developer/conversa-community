@@ -29,3 +29,14 @@ Personal Project (2024)
 ## Developer
 
 Hein Thu Tun
+
+## Website Screenshots
+
+### Home Page
+![Home Page](screenshots/home.webp)
+
+### About Us
+![About Us](screenshots/about-us.webp)
+
+### Programs
+![Programs](screenshots/programs.webp)
