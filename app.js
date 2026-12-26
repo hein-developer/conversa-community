@@ -259,12 +259,6 @@ if (photoLightbox) {
         );
         image.parentNode.insertBefore(trigger, image);
         trigger.appendChild(image);
-
-        const hint = document.createElement("span");
-        hint.className = "photo-lightbox-hint";
-        hint.setAttribute("aria-hidden", "true");
-        hint.textContent = "View larger";
-        trigger.appendChild(hint);
       }
 
       trigger.dataset.lightboxSrc = image.getAttribute("src");

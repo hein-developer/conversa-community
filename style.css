@@ -176,7 +176,11 @@ html.mobile-menu-open {
 .mobile-menu-links a:hover,
 .mobile-menu-links a:focus-visible {
   background: #eff6ff;
-  outline: none;
+}
+
+.mobile-menu-links a:focus-visible {
+  outline: 3px solid #2751a4;
+  outline-offset: 2px;
 }
 
 .mobile-menu-links a[aria-current="page"] {
@@ -192,6 +196,11 @@ html.mobile-menu-open {
 
 .mobile-menu-links a[aria-current="page"] .mobile-menu-arrow {
   color: #dbeafe;
+}
+
+.mobile-menu-links a[aria-current="page"]:focus-visible {
+  outline-color: #fff;
+  box-shadow: 0 0 0 5px #2751a4;
 }
 
 .mobile-menu-label {
@@ -307,17 +316,28 @@ main > header > span[aria-hidden="true"]:nth-of-type(2) {
   outline-offset: 3px;
 }
 
-.photo-lightbox-hint {
-  position: absolute;
-  right: 0.75rem;
-  bottom: 0.75rem;
-  padding: 0.5rem 0.75rem;
-  border-radius: 0.25rem;
-  background: rgba(15, 23, 42, 0.8);
-  color: #fff;
-  font-size: 0.875rem;
-  font-weight: 600;
-  line-height: 1.2;
+#webinars > .grid > article,
+#project-gallery > article {
+  display: flex;
+  flex-direction: column;
+}
+
+#webinars > .grid > article > div:last-child,
+#project-gallery > article > .p-3 {
+  flex: 1;
+}
+
+.event-status {
+  display: inline-flex;
+  gap: 0.25rem;
+  margin-bottom: 0.5rem;
+  border-radius: 0.375rem;
+  background: #f1f5f9;
+  padding: 0.25rem 0.5rem;
+  color: #334155;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.025em;
 }
 
 .photo-lightbox {
